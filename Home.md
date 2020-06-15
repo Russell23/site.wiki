@@ -5,3 +5,5 @@
 5. create folder in desktop
 - html(builder),css(artist),javascript(wizard)
 6. default name for home page is "index.html"
+7. e.g. <html> -- start
+</html> -- end
