@@ -1,5 +1,4 @@
-1. 
-2. <html>,<head>,<body>
+<html>,<head>,<body>
 
 - <h1>=heading 1
 - <p>=paragraph
@@ -11,4 +10,4 @@ font-family: (font);
 }
 - <a href="http://www."".com"target="_blank">My Link</a>=insert url
 - <br>=break(line)
-- 
+- class="container"
