@@ -15,3 +15,20 @@ isOld = false; // boolean data type
 cars = ['bmw','ford','gmc']; // collection data type is called an array
 alert(cars[0]); // this will return  'bmw'
 ```
+
+1. learned how to test conditions and change the flow of your program (normally programs run sequetial)
+
+- you can have as many else if statements as required
+
+```
+x = 5;
+if (x > 0) {
+   console.log("greater");
+}else if (x < 0) {
+   console.log("lesser");
+}else 
+   console.log("0");
+}
+```
+2. math in JavaScript follows order of operations (BEDMAS)
+3. == (test equality), = (assign a value to variable), != (not equal)
